@@ -4,7 +4,7 @@
 
 ## Get PCPulse
 PCPulse is a paid app (one-time purchase, no subscription) available only from the **Microsoft Store**:
-**<https://apps.microsoft.com/detail/9PPBR1SLDD5Q>**
+**<https://apps.microsoft.com/detail/9P6515SMXDD9>**
 
 The Store installs it, keeps it up to date and handles purchases and refunds.
 
